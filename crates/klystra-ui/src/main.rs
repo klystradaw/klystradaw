@@ -24,7 +24,6 @@ impl eframe::App for KlystraApp {
         // Top Transport Bar
         egui::TopBottomPanel::top("top_panel").show(ctx, |ui| {
             ui.horizontal(|ui| {
-
                 ui.label("KLYSTRA");
 
                 if ui.button("PLAY").clicked() {
@@ -35,12 +34,13 @@ impl eframe::App for KlystraApp {
                     self.engine.is_playing = false;
                 };
 
-                ui.add(egui::DragValue::new(&mut self.engine.bpm)
-                    .range(20..=400)
-                    .speed(0.1)
-                    .fixed_decimals(2)
-                    .suffix(" BPM"));
-
+                ui.add(
+                    egui::DragValue::new(&mut self.engine.bpm)
+                        .range(20..=400)
+                        .speed(0.1)
+                        .fixed_decimals(2)
+                        .suffix(" BPM"),
+                );
             })
         });
 

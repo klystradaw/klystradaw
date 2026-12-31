@@ -5,6 +5,9 @@ pub struct EngineState {
 
 impl Default for EngineState {
     fn default() -> Self {
-        Self { is_playing: false, bpm: 120.0 }
+        Self {
+            is_playing: false,
+            bpm: 120.0,
+        }
     }
 }
