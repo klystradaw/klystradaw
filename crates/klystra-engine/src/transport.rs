@@ -1,3 +1,5 @@
+use std::sync::atomic::{AtomicBool, AtomicU64, AtomicU32, Ordering};
+
 pub struct SharedTransport {
     pub is_playing: AtomicBool,
     bpm_bits: AtomicU32,

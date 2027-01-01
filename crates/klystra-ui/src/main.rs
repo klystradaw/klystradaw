@@ -1,7 +1,7 @@
 use std::sync::atomic::{AtomicBool, Ordering};
 
 use eframe::egui;
-use klystra_engine::AudioEngine;
+use klystra_engine::audio::AudioEngine;
 
 fn main() -> eframe::Result {
     let options = eframe::NativeOptions::default();
