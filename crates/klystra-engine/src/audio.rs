@@ -46,7 +46,7 @@ impl AudioEngine {
                         }
                     }
                 },
-                |err| eprintln!("Stream error"),
+                |_err| eprintln!("Stream error"),
                 None,
             )
             .unwrap();

@@ -1,4 +1,4 @@
-use std::sync::atomic::{AtomicBool, Ordering};
+use std::sync::atomic::{Ordering};
 
 use eframe::egui;
 use klystra_engine::audio::AudioEngine;
@@ -57,7 +57,7 @@ impl eframe::App for KlystraApp {
 
         egui::CentralPanel::default().show(ctx, |ui| {
             let sample_pos  = self.engine.transport.sample_pos.load(Ordering::Relaxed);
-            let label = ui.add(egui::Label::new(format!("Arrangement {sample_pos}")));
+            ui.add(egui::Label::new(format!("Arrangement {sample_pos}")));
         });
 
         ctx.request_repaint();
